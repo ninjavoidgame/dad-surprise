@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>برای تکیه‌گاه همیشگی من | روز پدر</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap');
+:root{--navy:#081a33;--navy2:#102b4e;--blue:#1c426b;--gold:#d8b875;--cream:#f4ead5;--muted:#bdcce0;--glass:rgba(13,35,63,.88)}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Vazirmatn',sans-serif;background:radial-gradient(circle at 50% 20%,#19395f 0,#0b203b 42%,#061326 100%);color:var(--cream);overflow-x:hidden;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#d8b875 1px,transparent 1px);background-size:34px 34px}
+header{position:sticky;top:0;z-index:100;text-align:center;padding:17px;background:rgba(5,17,33,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(216,184,117,.25);box-shadow:0 8px 28px #02091466}
+header h1{margin:0 0 12px;color:var(--gold);font-size:23px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}
+nav button{font-family:inherit;border:1px solid #d8b87555;background:#102b4e;color:var(--cream);padding:9px 18px;border-radius:24px;cursor:pointer;transition:.25s}
+nav button:hover,nav button.active{background:var(--gold);color:#091a30;transform:translateY(-2px)}
+.page{display:none;min-height:83vh;padding:42px 20px;animation:enter .45s ease}
+.page.active{display:block}.home{align-items:center;justify-content:center;text-align:center;flex-direction:column}.home.active{display:flex}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.hero{max-width:740px}.hero h2{font-size:40px;color:var(--gold);margin:14px 0}.hero p{font-size:18px;line-height:2.3;color:#d4dfed}
+.emblem{width:116px;height:116px;border:1px solid #d8b87599;border-radius:50%;display:grid;place-items:center;margin:auto;color:var(--gold);font-size:56px;box-shadow:0 0 0 9px #d8b87512,0 0 45px #d8b87522;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.btn{font-family:inherit;background:linear-gradient(135deg,#e4c98e,#b9914d);color:#091a30;border:0;border-radius:28px;padding:13px 27px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px #02091466;transition:.25s;margin-top:20px}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #02091488}
+.section-title{text-align:center;color:var(--gold);font-size:29px;margin:0 0 30px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:25px;max-width:1000px;margin:auto}
+.photo-card{background:linear-gradient(145deg,#17385d,#0c213c);padding:15px;border:1px solid #d8b87544;border-radius:22px;box-shadow:0 12px 32px #02091466;text-align:center;transition:.25s}.photo-card:hover{transform:translateY(-6px)}
+.photo-card img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:15px;border:3px solid #d8b87588;background:#0a1a2e}.photo-card p{color:var(--gold);font-weight:700;margin:13px 0 3px}
+.message-box{max-width:760px;background:linear-gradient(145deg,rgba(20,48,79,.96),rgba(8,25,46,.96));margin:auto;padding:34px;border:1px solid #d8b87555;border-radius:26px;box-shadow:0 15px 40px #02091466;line-height:2.5;font-size:17px}.message-box h2{text-align:center;color:var(--gold)}.message-box p{text-align:justify;color:#d9e3ef}.signature{text-align:left;margin-top:28px;color:var(--gold);font-weight:700}
+.surprise{display:none;margin:34px auto 0;max-width:750px;background:linear-gradient(145deg,#17385d,#0a1d35);padding:30px;border:1px solid #d8b87588;border-radius:26px;text-align:center;box-shadow:0 15px 40px #02091477;line-height:2.4}.surprise.show{display:block;animation:enter .8s}.surprise h2{color:var(--gold)}.surprise .big-star{font-size:66px;color:var(--gold);animation:float 2s infinite}
+footer{text-align:center;padding:25px;color:#c5ad7b;font-size:14px}
+.spark{position:fixed;top:-25px;pointer-events:none;z-index:999;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:600px){.hero h2{font-size:29px}.section-title{font-size:24px}.message-box{padding:22px}header h1{font-size:19px}.page{padding:32px 16px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>به افتخار تکیه‌گاه همیشگی من ✦</h1>
+  <nav>
+    <button class="active" data-page="home" onclick="changePage('home')">شروع</button>
+    <button data-page="photos" onclick="changePage('photos')">قاب خاطره‌ها</button>
+    <button data-page="message" onclick="changePage('message')">چند کلمه برای تو</button>
+    <button data-page="surprisePage" onclick="changePage('surprisePage')">هدیه آخر</button>
+  </nav>
+</header>
+
+<section id="home" class="page home active">
+  <div class="hero">
+    <div class="emblem">♛</div>
+    <h2>بابا، قهرمان من!</h2>
+    <p>این چند صفحه رو ساختم تا بهت بگم چقدر بودنت برام ارزشمنده؛<br>برای تمام لحظه‌هایی که محکم کنارم ایستادی و با حضورت بهم دلگرمی دادی.</p>
+    <button class="btn" onclick="changePage('photos')">ورود به خاطره‌ها ←</button>
+  </div>
+</section>
+
+<section id="photos" class="page">
+  <h2 class="section-title">چهار قاب از کلی خاطره ✦</h2>
+  <div class="photos">
+    <div class="photo-card"><img src="photo1.jpg" alt="خاطره اول"><p>لحظه‌هایی که موندگار شدن</p></div>
+    <div class="photo-card"><img src="photo2.jpg" alt="خاطره دوم"><p>کنار تو، با خیال راحت</p></div>
+    <div class="photo-card"><img src="photo3.jpg" alt="خاطره سوم"><p>خاطره‌هایی برای همیشه</p></div>
+    <div class="photo-card"><img src="photo4.jpg" alt="خاطره چهارم"><p>یکی از هزاران دلیل لبخند</p></div>
+  </div>
+  <div style="text-align:center;margin-top:42px"><button class="btn" onclick="changePage('message')">حالا چند کلمه... ←</button></div>
+</section>
+
+<section id="message" class="page">
+  <div class="message-box">
+    <h2>بابای عزیزم،</h2>
+    <p>شاید همیشه فرصت نکنم بگم، اما خیلی از چیزهایی که امروز بهشون تکیه می‌کنم، از تو یاد گرفتم. از صبوری‌ات، از تلاش‌هات و از اینکه حتی وقتی چیزی نمی‌گی، حضورت بهم قوت قلب می‌ده.</p>
+    <p>ممنونم که راه رو نشونم دادی، بهم اعتماد کردی و با رفتار و حرف‌هات یادم دادی برای چیزهای مهم زندگی تلاش کنم. می‌دونم هیچ جمله‌ای نمی‌تونه زحمت‌ها و محبت‌هات رو کامل توصیف کنه.</p>
+    <p>آرزو می‌کنم همیشه سلامت، آروم و خوشحال باشی و روزهای پیش روت پر از اتفاق‌های خوب باشه. به داشتن تو افتخار می‌کنم.</p>
+    <p style="text-align:center;color:var(--gold);font-weight:700">روزت مبارک، بابا جان ✦</p>
+    <div class="signature">با عشق، شایان (NinjaVoid) ♡</div>
+  </div>
+  <div style="text-align:center;margin-top:28px"><button class="btn" onclick="changePage('surprisePage')">هنوز یه چیز مونده... ←</button></div>
+</section>
+
+<section id="surprisePage" class="page">
+  <h2 class="section-title">یک هدیه کوچک، از ته دل 🎁</h2>
+  <div style="text-align:center">
+    <p style="font-size:18px;line-height:2;color:#d4dfed">برای آخر این یادگاری، یه پیام مخصوص برات کنار گذاشتم.</p>
+    <button class="btn" id="giftButton" onclick="openGift()">باز کردن هدیه</button>
+  </div>
+  <div class="surprise" id="gift">
+    <div class="big-star">✦</div>
+    <h2>بهترین بابای دنیا، روزت مبارک!</h2>
+    <p>ممنون که پشتمی، بهم امید می‌دی و با بودنت دنیا رو برام جای امن‌تری می‌کنی. هرچقدر هم بزرگ بشم، همیشه به بودنت افتخار می‌کنم.</p>
+    <p style="color:var(--gold);font-weight:700">دوستت دارم، بابا ❤️</p>
+    <div class="signature">Shayan (NinjaVoid)</div>
+  </div>
+</section>
+<footer>برای کسی که همیشه می‌شه بهش تکیه کرد · ساخته‌شده با عشق ✦</footer>
+<script>
+function changePage(id){
+  document.querySelectorAll('.page').forEach(page=>page.classList.remove('active'));
+  const target=document.getElementById(id);if(target)target.classList.add('active');
+  document.querySelectorAll('nav button').forEach(button=>button.classList.remove('active'));
+  const navButton=document.querySelector('nav button[data-page="'+id+'"]');if(navButton)navButton.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function openGift(){
+  const gift=document.getElementById('gift'),button=document.getElementById('giftButton');
+  if(gift.classList.contains('show'))return;
+  gift.classList.add('show');button.textContent='هدیه باز شد ✦';button.disabled=true;button.style.opacity='.7';button.style.cursor='default';
+  sparkles();gift.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function sparkles(){
+  for(let i=0;i<32;i++){
+    const item=document.createElement('div');item.className='spark';item.textContent=['✦','✨','⭐','✧'][Math.floor(Math.random()*4)];
+    item.style.left=Math.random()*100+'vw';item.style.fontSize=(14+Math.random()*18)+'px';item.style.color='#e2c47f';item.style.animationDuration=(3+Math.random()*4)+'s';item.style.animationDelay=Math.random()*1.5+'s';
+    document.body.appendChild(item);setTimeout(()=>item.remove(),9000);
+  }
+}
+</script>
+</body>
+</html>
